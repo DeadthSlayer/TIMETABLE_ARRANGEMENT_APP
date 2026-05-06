@@ -1,5 +1,3 @@
-# TIMETABLE_ARRANGEMENT_APP
-GIVE THE TIMETABLE OF TEACHERS AND THIER SUBJECT LIST , TELL WHO IS ABSENT(multiple) AND GET THE PERFECT ARRANGEMENTS IN NO TIME (1-5s)
 # School Substitute Arrangement Management System
 
 A locally hosted Python application for generating school substitute teacher arrangements from a teacher timetable PDF and a teacher-subject Excel file.
